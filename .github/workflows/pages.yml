@@ -29,8 +29,10 @@ jobs:
           mkdir -p _site
           unzip -q site/hima-store-final.zip -d _site
 
-      - name: Configure Pages
+      - name: Configure Pages and enable the site
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
